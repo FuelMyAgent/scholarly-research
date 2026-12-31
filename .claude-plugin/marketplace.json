@@ -1,0 +1,28 @@
+{
+  "name": "fuelmyagent-scholarly",
+  "owner": {
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com"
+  },
+  "description": "FuelMyAgent plugins for Claude: scholarly research.",
+  "plugins": [
+    {
+      "name": "scholarly-research",
+      "source": "./",
+      "description": "Scholarly Research: find papers on OpenAlex, Semantic Scholar and Google Scholar, check citation counts by DOI on OpenCitations, write literature overviews with a source for each claim, and search open access books, NASA technical reports, gene symbols and drug targets inside Claude. Cites only works it fetched, with a DOI or link. Pay per result on Apify.",
+      "category": "productivity",
+      "tags": [
+        "academic papers",
+        "literature review",
+        "citations",
+        "google scholar",
+        "semantic scholar",
+        "openalex",
+        "open access books",
+        "nasa reports",
+        "gene symbols",
+        "drug targets"
+      ]
+    }
+  ]
+}

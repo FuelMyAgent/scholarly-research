@@ -1,0 +1,15 @@
+{
+  "name": "scholarly-research",
+  "version": "1.0.0",
+  "description": "Find and cite scholarly sources from your AI agent: papers on a topic, by an author or by DOI from OpenAlex, Semantic Scholar and Google Scholar, with abstracts, citation counts and open-access PDF links; citation counts, citing papers and references by DOI from OpenCitations; literature overviews with a numbered source for each claim and a search log that can be repeated; free academic books from the Directory of Open Access Books; public NASA technical reports; and human gene symbols, gene IDs, diseases, drugs and drug targets from HGNC and the Open Targets Platform. Cites only works it fetched, each with a DOI or link, never invents a citation, names the source and date of every citation count, and says when only abstracts were read. Gene and target data is research information, not medical advice. Pay per result on your Apify account.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "scholarly-data": {
+      "url": "https://mcp.apify.com/?tools=muhammadafzal/google-scholar-scraper,muhammadafzal/semantic-scholar-scraper,muhammadafzal/openalex-scholarly-works-scraper,muhammadafzal/open-citations-scraper,muhammadafzal/doab-open-access-books-scraper,muhammadafzal/nasa-technical-reports-scraper,muhammadafzal/open-targets-platform-scraper,muhammadafzal/hgnc-gene-symbols-scraper",
+      "type": "http",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
